@@ -12,10 +12,6 @@ Building practical software, systems-level foundations, and cloud-first AI tools
 - 3rd-Semester ISE Core: Operating Systems, Data Structures & Algorithms, Digital Logic Design & COA, OOPs with Java
 - Shipping lightweight, cloud-first AI apps and workflow automation tools
 
-### Featured Projects *(Update as you ship)*
-1. **Project 1 Name** — One-line impact statement + live demo link
-2. **Project 2 Name** — One-line impact statement + live demo link
-3. **Project 3 Name** — One-line impact statement + live demo link
 
 ### Connect
 - **GitHub:** `@jeevandr8-gif`
